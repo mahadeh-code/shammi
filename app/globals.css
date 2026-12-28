@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme inline { --font-sans:var(--f),serif; --font-script:var(--s),cursive; }
+@theme { --color-night:#241032; --color-card:#ffffff17; --color-ivory:#fff3f5; --color-mute:#e7c6dc; --color-heart:#ff6f91; --color-paper:#fff6ec; --color-ink:#5a2440; }
+body{background:linear-gradient(180deg,#1b0b2e 0%,#4a1a4f 55%,#a8476b 100%) fixed;color:var(--color-ivory);font-family:var(--font-sans);font-size:1.15rem;overflow:hidden}
+.title{font-family:var(--font-script);font-size:clamp(2.2rem,8vw,3.6rem);font-weight:600;line-height:1.25;text-wrap:balance;text-shadow:0 0 28px #ff8fb188}
+.btn{border-radius:99px;padding:.8rem 1.75rem;font-weight:600;cursor:pointer;background:linear-gradient(120deg,#ff8fab,#ff5c86);color:#2b0a1e;box-shadow:0 0 30px #ff6f9166;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 44px #ff6f91aa}
+.btn:active{transform:scale(.95)}
+.btn:disabled{opacity:.4}
+.soft{background:var(--color-card);color:var(--color-ivory);border:1px solid #ffc2d455;box-shadow:none;backdrop-filter:blur(8px)}
+.petal{position:fixed;top:-5vh;border-radius:100% 0;background:#ffadc4;pointer-events:none;animation:fall linear infinite}
+.star{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;pointer-events:none;animation:twinkle 3s ease-in-out infinite}
+@keyframes fall{to{transform:translate(12vw,110vh) rotate(540deg)}}
+@keyframes twinkle{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}.star{animation:none}}
+:focus-visible{outline:2px solid var(--color-heart);outline-offset:3px}
